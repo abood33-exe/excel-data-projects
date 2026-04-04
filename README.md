@@ -1,7 +1,7 @@
 # 📊 Excel Data Cleaning & Logical Analysis Project
 
 ##  Project Overview
-This project demonstrates a manual and logical approach to cleaning messy datasets, ensuring data consistency, and generating financial summaries.
+This project demonstrates a manual and logical approach to cleaning messy datasets, ensuring data consistency,and generating financial summaries.
 
 ##  Key Functions & Techniques Used
 * **Text Standardization (PROPER):** Used to unify name formats (e.g., converting "jhon" and "JHON" to "Jhon").
