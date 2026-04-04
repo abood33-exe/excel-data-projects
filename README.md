@@ -1,30 +1,27 @@
-# 📊 Excel Data Cleaning & Analysis Project
+# 📊 Excel Data Cleaning & Logical Analysis Project
 
 ##  Project Overview
-This project demonstrates the process of transforming messy, raw data into a structured format and generating actionable insights using Pivot Tables.
+This project demonstrates a manual and logical approach to cleaning messy datasets, ensuring data consistency, and generating financial summaries.
 
-##  Key Skills
-* *Data Cleaning:* Removing duplicates and handling missing values.
-* *Formulas:* Calculating total compensations.
-* *Analysis:* Summarizing data using Pivot Tables.
+##  Key Functions & Techniques Used
+* **Text Standardization (PROPER):** Used to unify name formats (e.g., converting "jhon" and "JHON" to "Jhon").
+* **Logical Cleaning (IF Function):** Handled missing data by displaying "non" instead of blank cells for better readability.
+* **Data Formatting (Conditional Formatting):** Highlighted specific values (like "non") for easy visual auditing.
+* *Data Integrity:* Used Remove Duplicates to ensure each record is unique.
+* *Advanced Reporting:* Created Total Salary calculations and a *Pivot Table* for a grand summary.
 
-
+---
 
 ##  Visual Workflow
 
 ### 1. Raw Data (The Problem)
-The initial dataset had inconsistent names and blank bonus fields.
+Initial data had inconsistent naming cases, duplicates, and missing bonus values.
 ![Raw Data](FIRST-RAW-DATA.png)
 
-### 2. Cleaned Data (The Solution)
-Standardized the records and filled missing information.
+### 2. Cleaned & Logic-Based Data (The Solution)
+Applied PROPER for names, IF for missing values, and calculated the Total_Salary.
 ![Cleaned Data](PRO-AFTER1.png)
 
-### 3. Final Insights (Pivot Table)
-A summary table showing the total expenditure per employee.
-![Pivot Table](PIVOT-TABLE FINAL.png)
-
-
-
-## 📁 Files in this Repository
-* *PROJECT XX.xlsx*: The full working Excel file with all stagesV
+### 3. Final Summary (Pivot Table)
+A professional report showing the total financial impact per employee.
+![Pivot Table](PIVOT-TABLE)
