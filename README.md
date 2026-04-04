@@ -24,4 +24,4 @@ Applied PROPER for names, IF for missing values, and calculated the Total_Salary
 
 ### 3. Final Summary (Pivot Table)
 A professional report showing the total financial impact per employee.
-![Pivot Table](PIVOT-TABLEFINAL.png)
+![Pivot Table](PIVOT-TABLE.png)
